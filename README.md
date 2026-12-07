@@ -66,7 +66,8 @@ Online booking settings: earliest and latest booking time, time step and the bre
 ![Statistics](screenshots/statistics.webp)
 Revenue by day, the most requested services and the employees with the most appointments.
 
-![Mobile app calendar](screenshots/mobile-app-calendar.webp)
+<img src="screenshots/mobile-app-calendar.webp" alt="Mobile app calendar" width="300">
+
 The salon app: the calendar by day.
 
 All screenshots show demo data, not real customers.
